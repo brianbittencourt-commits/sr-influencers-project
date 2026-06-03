@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+Posts/
+DM-Reports/
+Briefings/
+Native-Newsletter/
+Virality-Reports/
+Comments-Logs/
+Radar/
+uploads/
+*.tmp
+*.bak
